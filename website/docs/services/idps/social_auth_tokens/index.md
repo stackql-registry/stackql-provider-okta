@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage okta resources using SQL
+description: "Query, deploy and manage the social_auth_tokens resource in the okta idps service using SQL"
 custom_edit_url: null
 image: /img/stackql-okta-provider-featured-image.png
 ---
