@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage okta resources using SQL
+description: "Query, deploy and manage the dr_status resource in the okta dr service using SQL"
 custom_edit_url: null
 image: /img/stackql-okta-provider-featured-image.png
 ---

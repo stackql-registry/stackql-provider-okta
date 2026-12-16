@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage okta resources using SQL
+description: "Query, deploy and manage the app_target_roles resource in the okta oauth2 service using SQL"
 custom_edit_url: null
 image: /img/stackql-okta-provider-featured-image.png
 ---
