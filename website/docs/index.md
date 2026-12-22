@@ -12,6 +12,7 @@ description: Query, deploy and manage Okta resources using SQL
 custom_edit_url: null
 image: /img/stackql-okta-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';

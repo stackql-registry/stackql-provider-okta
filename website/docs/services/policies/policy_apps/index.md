@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage okta resources using SQL
+description: "Query, deploy and manage the policy_apps resource in the okta policies service using SQL"
 custom_edit_url: null
 image: /img/stackql-okta-provider-featured-image.png
 ---
